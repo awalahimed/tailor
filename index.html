@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailor's Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Digital Tailor's Assistant</h1>
+        <form id="orderForm">
+            <h2>Add New Order</h2>
+            <input type="text" id="customerName" placeholder="Customer Name" required>
+            <input type="tel" id="phoneNumber" placeholder="Phone Number" required>
+            <input type="text" id="clothingItem" placeholder="Clothing Item (e.g., Shirt)" required>
+            <input type="date" id="dueDate" required>
+            <button type="submit">Save Order</button>
+        </form>
+
+        <div class="dashboard">
+            <h2>Current Orders</h2>
+            <div id="orderList">
+                </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
