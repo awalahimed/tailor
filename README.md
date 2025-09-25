@@ -48,4 +48,4 @@ This is the first version of the application. Here are some features planned for
 * [ ] **Data Persistence:** Use `localStorage` to save orders so they don't disappear when the page is refreshed.
 * [ ] **Update Order Status:** Add buttons to each order card to change its status (e.g., "In Progress," "Ready for Pickup," "Completed").
 * [ ] **Delete Orders:** Add a delete button (`X`) to each card to remove completed or canceled orders.
-* [ ] **Search & Filter:** Implement a search bar to quickly find an order by customer name or phone number.
+* [ ] **Search & Filter:** Implement a search bar to quickly find an order by customer name or phone number..
